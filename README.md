@@ -78,7 +78,7 @@ AventraTaskTracker/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone https://github.com/mhiql/AventraTaskTracker.git
 ```
 
 ### 2. Navigate to the project directory
